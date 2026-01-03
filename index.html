@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Note Taker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Cloud Based Note Taker</h2>
+
+<input type="text" id="noteTitle" placeholder="Title">
+<textarea id="noteContent" placeholder="Write your note..."></textarea>
+<button onclick="addNote()">Save Note</button>
+
+<ul id="notesList"></ul>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
